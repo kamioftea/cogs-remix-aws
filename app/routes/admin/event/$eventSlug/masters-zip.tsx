@@ -17,7 +17,7 @@ export const loader: LoaderFunction = async ({ params }) => {
     throw new Response("Event not found", { status: 404 });
   }
 
-  if (!tournament.kowMastersEventId) {
+  if (!tournament.kowMastersEventId || !tournament.kowMastersSeason) {
     throw new Response("Event missing masters id", { status: 500 });
   }
 
