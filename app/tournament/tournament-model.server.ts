@@ -1990,12 +1990,16 @@ with the lower ranking in the tournament scores.`),
     date: dayjs("2027-04-17"),
     imageUrl: "cogs-of-war-2027.png",
     imageDescription:
-        "",
+      "Battlelines of demons and Basileans clash. An archdemon and a dragonrider loom over their respective" +
+      " armies. The image is greyscale with the foregoorund ooof the Basilean line higlighted in monochrome yellow.",
     openGraph: {
       imageUrl:
           "https://kow.c-o-g-s.org.uk/_static/images/cogs-of-war-2027-og.png",
       imageAlt:
-          "",
+          "Battlelines of demons and Basileans clash. An archdemon and a dragonrider loom over their respective" +
+        " armies. The image is greyscale with the foregoorund ooof the Basilean line higlighted in monochrome yellow." +
+        " Overlaid text reads 'Chesterfield Open Gaming Society Presents Cogs of War 2027, A Kings of War Tournament," +
+        " 17th April 2027'.",
     },
     description: `A one-day Kings of War singles tournament using the 4th edition rules.`,
     about: {
