@@ -2024,8 +2024,8 @@ with the lower ranking in the tournament scores.`),
         title: "Tournament organiser",
         content: unsafeRenderMarkdown(`
 The tournament organiser for this event is Jeff Horton. If you have
-questions or feedback, please email Steven at
-[jeff@goblinoid.co.uk](mailto:jeff@goblinoid.co.uk)..`),
+questions or feedback, please email Jeff at
+[jeff@goblinoid.co.uk](mailto:jeff@goblinoid.co.uk).`),
       },
       {
         title: "Tickets",
