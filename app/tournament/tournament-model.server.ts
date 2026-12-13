@@ -2003,7 +2003,7 @@ with the lower ranking in the tournament scores.`),
     },
     description: `A one-day Kings of War singles tournament using the 4th edition rules.`,
     about: {
-      What: ["24 players, 1995 points, 3 games"],
+      What: ["24 players, 2000 points, 3 games"],
       When: ["17th April 2027, 9:30 until 17:30"],
       Where: [
         "The Parish Centre",
@@ -2033,8 +2033,8 @@ questions or feedback, please email Jeff at
 To sign up for this event, please [fill in the sign-up form](
 https://kow.c-o-g-s.org.uk/event/cogs-of-war-2027/sign-up).
 
-Tickets are priced at £25, [payable via PayPal](
-https://www.paypal.com/paypalme/KamiOfTea/25).
+Tickets are priced at £20, [payable via PayPal](
+https://www.paypal.com/paypalme/KamiOfTea/20).
 
 If you’d prefer to pay using a different payment method, please contact
 the tournament organiser.
@@ -2067,7 +2067,7 @@ Thank you.`),
       {
         title: "Preparation",
         content: unsafeRenderMarkdown(`
-You will need a 1995 point Kings of War army.  This should be built using the standard army
+You will need a 2000 point Kings of War army.  This should be built using the standard army
 selection and composition rules in the
 [4th edition mantic companion app](https://companion.manticgames.com/kings-of-war-list-builder/).
 
@@ -2092,7 +2092,7 @@ It should be clear to your opponent what each unit in your army represents.
       {
         title: "Things to bring with you",
         content: unsafeRenderMarkdown(`
-- Your 1995 point army.
+- Your 2000 point army.
 - Three copies of your list.
 - Dice, tape measure, arc template, and tokens.
 - A chess clock (physical or app)`),
@@ -2191,7 +2191,7 @@ enemy units you routed during the game.
 | ------------------- | --------- |
 |  500+               | +1        |
 | 1100+               | +2        |
-| 1695+               | +3        |
+| 1700+               | +3        |
 
 Players will therefore score up to fifteen tournament points per round.
 With three list submission points, the maximum available tournament
@@ -2216,8 +2216,8 @@ most sporting award. Ties will be broken in the favour of the player
 with the lower ranking in the tournament scores.`),
       },
     ],
-    costInPounds: 25,
-    payPalLink: "https://www.paypal.com/paypalme/KamiOfTea/25",
+    costInPounds: 20,
+    payPalLink: "https://www.paypal.com/paypalme/KamiOfTea/20",
     additionalFields: [
       {
         name: "army_list",
@@ -2264,18 +2264,18 @@ with the lower ranking in the tournament scores.`),
     ],
     scenarios: [],
     maxAttendees: 24,
-    pointsLimit: 1995,
+    pointsLimit: 2000,
     listSubmissionDeadline: dayjs('2027-04-10T23:59:59'),
     listsSubmissionClosed: false,
     //kowMastersSeason: 12,
     //#kowMastersEventId: 497,
     //manticCompanionEventId: 973,
     //manticCompanionEventGroup: 'kings-of-war-4th-edition-events',
-    // bands: [
-    //   [1955, 3],
-    //   [1255, 2],
-    //   [575, 1]
-    // ],
+    bands: [
+      [1700, 3],
+      [1100, 2],
+      [500, 1]
+    ],
     randomiseTables: true,
     bonusPoints: {
       win: 5,
