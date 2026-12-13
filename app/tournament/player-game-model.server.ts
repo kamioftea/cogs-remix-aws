@@ -294,6 +294,10 @@ async function updateScoresForAttendee(game: PlayerGame, attrition: number) {
   if (!attendee) {
     return;
   }
+  
+  if(attendee.additionalFields == null) {
+    attendee.additionalFields = {}
+  }
 
   attendee.scoresPerRound = attendee.scoresPerRound ?? [];
   attendee.scoresPerRound[game.roundIndex] = game.totalScore ?? 0;

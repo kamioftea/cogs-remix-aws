@@ -197,7 +197,7 @@ export default function EventIndexPage() {
               </td>
               <td>{getStatusTags(attendee)}</td>
               <td>{
-                attendee.additionalFields["bonus_points"]
+                attendee.additionalFields?.["bonus_points"]
                 ? parseInt(attendee.additionalFields["bonus_points"])
                 : 0
               }</td>
